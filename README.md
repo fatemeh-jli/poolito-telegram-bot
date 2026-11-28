@@ -24,7 +24,11 @@
 Instead of complicated financial dashboards, Poolito provides a conversational interface where users can record transactions, track their balance, and review their financial activity directly inside Telegram.
 
 پولیتو با هدف ساده‌کردن مدیریت مالی شخصی ساخته شده؛ بدون اپلیکیشن‌های پیچیده، فقط با استفاده از تلگرام می‌توان درآمد، هزینه‌ها و وضعیت مالی را مدیریت کرد.
-
+<p align="center">
+  <a href="https://t.me/Poolito_Bot">
+    <img src="https://img.shields.io/badge/Try%20Poolito-Open%20on%20Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  </a>
+</p>
 ---
 
 ## Features | قابلیت‌ها
