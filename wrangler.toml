@@ -2,3 +2,9 @@
 name = "poolito-telegram-bot"
 main = "worker.js"
 compatibility_date = "2026-11-26"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "poolito-db"
+database_id = "25b7ae2e-5f52-4c47-961a-0ece388ea553"
+migrations_dir = "migrations"
